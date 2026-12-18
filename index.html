@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Safari Security — Uji Keamanan Website untuk UMKM Indonesia</title>
+<meta name="description" content="Safari Security: jasa pengujian keamanan website dan API untuk UMKM Indonesia. Audit Dasar Rp300.000, paket Standar Rp1.499.000, laporan berbahasa Indonesia.">
+<link rel="agent-manifest" href="agent-manifest.json">
+<link rel="stylesheet" href="styles.css">
+<script type="module" src="script.js"></script>
+<script type="module" src="site.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <h1>Safari Security</h1>
+  <p>Uji keamanan website &amp; API untuk UMKM Indonesia — manual, terukur, dan hanya dengan izin tertulis pemilik sistem.</p>
+</header>
+
+<main>
+  <section aria-labelledby="services-heading">
+    <h2 id="services-heading">Layanan</h2>
+    <div id="services-list" class="grid"></div>
+  </section>
+
+  <section aria-labelledby="pricing-heading">
+    <h2 id="pricing-heading">Paket Harga</h2>
+    <div id="pricing-list" class="grid"></div>
+    <p class="muted">Harga di atas adalah harga paket tetap untuk satu website/aplikasi web. Kebutuhan di luar cakupan paket dibicarakan dulu sebelum ada kesepakatan.</p>
+  </section>
+
+  <section aria-labelledby="faq-heading">
+    <h2 id="faq-heading">Pertanyaan Umum</h2>
+    <div id="faq-list"></div>
+  </section>
+
+  <section aria-labelledby="quote-heading">
+    <h2 id="quote-heading">Minta Penawaran</h2>
+    <p>Isi formulir ini untuk meminta penawaran audit. Ini bukan pembayaran dan belum menjadwalkan pengujian — pengujian hanya dimulai setelah izin tertulis disepakati.</p>
+    <form id="quote-form" novalidate>
+      <label>Nama Anda
+        <input id="quote-name" data-field="name" type="text" maxlength="80" autocomplete="name" required>
+      </label>
+      <label>Email atau nomor WhatsApp
+        <input id="quote-contact" data-field="contact" type="text" maxlength="120" autocomplete="email" required>
+      </label>
+      <label>Website/aplikasi yang akan diuji
+        <input id="quote-target" data-field="target" type="text" maxlength="200" placeholder="mis. tokosaya.example" required>
+      </label>
+      <label>Paket
+        <select id="quote-package" data-field="packageId"></select>
+      </label>
+      <label>Catatan (opsional)
+        <textarea id="quote-notes" data-field="notes" maxlength="500" rows="3"></textarea>
+      </label>
+      <label class="check">
+        <input id="quote-owns" data-field="ownsTarget" type="checkbox">
+        Target di atas adalah sistem milik saya sendiri, atau saya berwenang mengujinya.
+      </label>
+      <p id="quote-error" class="error" role="alert"></p>
+      <button type="submit">Kirim permintaan penawaran</button>
+    </form>
+    <div id="quote-result" hidden>
+      <h3>Permintaan diterima</h3>
+      <pre data-receipt></pre>
+    </div>
+  </section>
+
+  <section id="assistant" class="assistant" aria-labelledby="assistant-heading">
+    <h2 id="assistant-heading">Tanya Asisten Safari Security</h2>
+    <p>Asisten ini bisa menjelaskan layanan dan harga, menjawab pertanyaan umum, dan membantu mengirim permintaan penawaran untuk sistem milik Anda sendiri.</p>
+    <p class="assistant-note">Pesan Anda dan data halaman yang dibaca asisten dikirim ke penyedia LLM yang Anda pilih di pengaturan di bawah. Apa pun yang tidak bisa dibatalkan akan meminta konfirmasi Anda dulu.</p>
+    <p id="assistant-status" role="status">Menghubungkan asisten… Bila pesan ini tetap tampil, asisten tidak dapat dimuat. Anda tetap bisa memakai halaman ini secara langsung.</p>
+    <div id="agent-app">
+      <div data-ns-slot="header"></div>
+      <div class="assistant-panels">
+        <div data-ns-slot="chat"></div>
+        <div data-ns-slot="agents"></div>
+      </div>
+      <div data-ns-slot="settings"></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="contact-heading">
+    <h2 id="contact-heading">Kontak</h2>
+    <p>WhatsApp: 0831-1530-4859 · Email: agussafaripegayamanjaya@gmail.com · Buleleng, Bali, Indonesia</p>
+  </section>
+</main>
+
+<footer>
+  <p>Safari Security — pengujian keamanan hanya dengan izin tertulis. Situs ini adalah situs agentik terbuka: jaringan agennya diterbitkan di <a href="agent-manifest.json">agent-manifest.json</a> dan berjalan di browser pengunjung dengan kunci LLM pengunjung sendiri.</p>
+</footer>
+</body>
+</html>

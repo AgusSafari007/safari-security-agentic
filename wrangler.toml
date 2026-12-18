@@ -1,0 +1,7 @@
+# Safari Security — situs agentik statis (Open Agentic Web Challenge)
+# Deploy: wrangler deploy (dari folder ini)
+name = "safari-security"
+compatibility_date = "2026-12-01"
+
+[assets]
+directory = "."

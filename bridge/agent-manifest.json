@@ -1,0 +1,10 @@
+{
+  "networks": [
+    {
+      "name": "safari_security"
+    }
+  ],
+  "actions": {
+    "version": 1
+  }
+}

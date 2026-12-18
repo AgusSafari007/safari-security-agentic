@@ -1,0 +1,106 @@
+:root {
+  --ink: #14201a;
+  --muted: #55645c;
+  --accent: #14532d;
+  --accent-2: #7c2d12;
+  --paper: #f7f5ef;
+  --card: #ffffff;
+  --line: #ddd6c7;
+  --ns-primary: #14532d;
+  --ns-accent: #7c2d12;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+  line-height: 1.55;
+}
+
+.site-header {
+  background: var(--accent);
+  color: #fff;
+  padding: 2.2rem 1.2rem 1.6rem;
+}
+.site-header h1 { margin: 0 0 .4rem; font-size: 2rem; }
+.site-header p { margin: 0; max-width: 44rem; }
+
+main { max-width: 62rem; margin: 0 auto; padding: 1.2rem; }
+section { margin: 2rem 0; }
+h2 { border-bottom: 2px solid var(--line); padding-bottom: .3rem; }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1rem; }
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: .6rem;
+  padding: 1rem 1.1rem;
+}
+.card h3 { margin-top: 0; }
+.price { font-size: 1.5rem; font-weight: 700; color: var(--accent); margin: .2rem 0; }
+.muted { color: var(--muted); }
+
+details {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: .5rem;
+  padding: .6rem .9rem;
+  margin: .5rem 0;
+}
+summary { cursor: pointer; font-weight: 600; }
+
+form label { display: block; margin: .8rem 0; font-weight: 600; }
+form input[type="text"], form select, form textarea {
+  display: block; width: 100%; margin-top: .3rem; padding: .55rem;
+  border: 1px solid var(--line); border-radius: .4rem; font: inherit; font-weight: 400;
+  background: #fff;
+}
+form label.check { font-weight: 400; }
+form label.check input { margin-right: .4rem; }
+.error { color: #b91c1c; min-height: 1.2em; }
+
+button {
+  font: inherit; cursor: pointer; border-radius: .45rem;
+  border: 1px solid var(--accent); background: var(--accent); color: #fff;
+  padding: .55rem 1rem;
+}
+button:hover { background: #0e3d21; }
+
+#quote-result {
+  background: #eef7f0; border: 1px solid var(--accent);
+  border-radius: .6rem; padding: 1rem; margin-top: 1rem;
+}
+#quote-result pre { white-space: pre-wrap; font: inherit; margin: 0; }
+
+footer { max-width: 62rem; margin: 0 auto; padding: 1.2rem; color: var(--muted); }
+
+/* --- Asisten agentik --- */
+.assistant-note { color: var(--muted); font-size: .92rem; }
+#agent-app {
+  background: var(--card); border: 1px solid var(--line); border-radius: .7rem;
+  padding: .8rem; margin-top: .8rem;
+}
+.assistant-panels { display: grid; grid-template-columns: 1fr; gap: .8rem; }
+#agent-app button { background: var(--ns-primary); border-color: var(--ns-primary); }
+#agent-app button:hover { background: #0e3d21; }
+#agent-app input, #agent-app textarea, #agent-app select {
+  font: inherit; padding: .45rem; border: 1px solid var(--line); border-radius: .4rem;
+}
+
+dialog.assistant-review {
+  border: 1px solid var(--line); border-radius: .7rem; padding: 1.2rem;
+  max-width: 32rem; width: calc(100% - 2rem);
+}
+dialog.assistant-review h2 { border: none; margin-top: 0; }
+dialog.assistant-review dl { display: grid; grid-template-columns: auto 1fr; gap: .25rem .8rem; }
+dialog.assistant-review dt { font-weight: 700; }
+dialog.assistant-review dd { margin: 0; overflow-wrap: anywhere; }
+dialog.assistant-review pre { white-space: pre-wrap; font-size: .85rem; }
+dialog.assistant-review button { margin: .8rem .5rem 0 0; }
+dialog.assistant-review button.assistant-decline {
+  background: #fff; color: var(--ink); border-color: var(--line);
+}
+dialog.assistant-review button.assistant-decline:hover { background: var(--paper); }

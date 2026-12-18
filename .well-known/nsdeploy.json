@@ -1,0 +1,18 @@
+{
+  "exports": [
+    {
+      "aliases": [
+        "safari_security",
+        "safari_security_assistant"
+      ],
+      "front_man": "safari_security_assistant",
+      "network": "safari_security",
+      "url": "safari_security"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  },
+  "protocol": "nsdeploy-link/v1"
+}
